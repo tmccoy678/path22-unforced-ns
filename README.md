@@ -14,6 +14,11 @@ physical similarity map, and continuum successor. It also records the checked
 general relation-preservation theorem and the proof required before that
 theorem can be transported into a fluid representation.
 
+[`Less Than Epoch-Making`](https://github.com/tmccoy678/less-than-epoch-making)
+is cited as the shared public methodological foundation. This repository
+remains authoritative for the finite unforced realization, data certificate,
+physical scaling, and continuum successor statement.
+
 The finite numerical realization has viscosity \(\nu=0.01\), initial resolved
 energy \(E(0)=1\), and domain \(\mathbb T^3=[0,2\pi)^3\):
 
