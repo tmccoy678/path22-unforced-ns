@@ -9,7 +9,11 @@ with matched control and cross-architecture reproduction. In particular,
 `path22_self_carriage` binds zero body force, positive energy, disappearance at
 the declared probe, and later probe recovery for the committed data.
 
-That result remains closed when a stronger successor is posed.
+That result remains closed when a broader successor is posed.
+
+The repository-wide claim types, result vocabulary, and general
+relation-preservation theorem are recorded in
+[`SEMANTIC-GRAMMAR.md`](SEMANTIC-GRAMMAR.md).
 
 ## Open successor
 

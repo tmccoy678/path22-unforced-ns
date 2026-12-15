@@ -8,6 +8,12 @@ the divergence-free subspace, normalizes the resolved kinetic energy, and
 releases the field under three-dimensional incompressible Navier–Stokes with
 zero body force.
 
+The [exact semantic grammar](SEMANTIC-GRAMMAR.md) separates the committed
+finite realization, its Lean data certificate, cross-architecture replay,
+physical similarity map, and continuum successor. It also records the checked
+general relation-preservation theorem and the proof required before that
+theorem can be transported into a fluid representation.
+
 The finite numerical realization has viscosity \(\nu=0.01\), initial resolved
 energy \(E(0)=1\), and domain \(\mathbb T^3=[0,2\pi)^3\):
 
