@@ -125,6 +125,9 @@ and its matched control. The continuum target is an a posteriori residual and
 spectral-tail certificate carrying this prescribed initial field into a known
 global smoothness regime.
 
+The [theorem and successor ledger](THEOREM-LEDGER.md) preserves this closed
+finite result separately from that continuum successor.
+
 ## Reproduce
 
 ```sh
