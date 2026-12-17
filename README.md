@@ -95,6 +95,10 @@ matched control, cross-architecture reproduction, finite formal certificate,
 and physical similarity map. The scoped originality search and nearest partial
 precedents are recorded in [`NOVELTY-SEARCH.md`](NOVELTY-SEARCH.md).
 
+[`TOTILAS-BRIDGE.md`](TOTILAS-BRIDGE.md) records a separately typed
+computational descendant of the ordered-entry and self-carriage discipline;
+it does not merge the CNF controller with this fluid theorem.
+
 ## Computational scale
 
 | Layer | Exact public scale |
