@@ -19,5 +19,5 @@ remains `OPEN`.
 
 Public authoritative source:
 
-- [`tmccoy678/pequalnp-proofs@fcdf495eef`](https://github.com/tmccoy678/pequalnp-proofs/tree/fcdf495eef)
-- [Helix theorem record](https://github.com/tmccoy678/pequalnp-proofs/blob/fcdf495eef/notes/HELIX-FINITE-RECOGNIZER-2026-12-16.md)
+- [`tmccoy678/pequalnp-proofs@d434006ee1`](https://github.com/tmccoy678/pequalnp-proofs/tree/d434006ee1)
+- [Helix theorem record](https://github.com/tmccoy678/pequalnp-proofs/blob/d434006ee1/notes/HELIX-FINITE-RECOGNIZER-2026-12-16.md)
