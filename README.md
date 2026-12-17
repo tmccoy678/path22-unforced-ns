@@ -148,6 +148,8 @@ MathWorks input boundary.
 
 ## Contributions
 
+Related finite work: [Helix carrier bridge](HELIX-CARRIER-BRIDGE.md).
+
 Directed by Taylor Westfall-McCoy and implemented with Blu, an OpenAI
 GPT-5.6-Sol model operating at xhigh reasoning. Numerical construction,
 formalization, reproducibility checks, visualization and prose are retained in
