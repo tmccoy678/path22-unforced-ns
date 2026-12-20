@@ -61,6 +61,14 @@ Here \(R\) is retention measured by the fixed annular probe array. The theorem
 records disappearance and later recovery at the probe while field energy
 remains positive.
 
+`Path22/SixDirectionNode.lean` separately checks one complete dependency-free
+64-state local six-direction law. Exactly four states change, sixty are fixed,
+the law commutes with depth reflection, and the clean depth pair exposes exact
+`OR`, `AND`, and `XOR` observables. It also records the contrast between this
+pointwise local rule and the naive `64^14400` global plane table. This finite
+node law is an adjacent representation theorem, not a continuum
+Navier–Stokes claim.
+
 ## Literature position
 
 The project occupies a junction that current work treats in separate pieces:
